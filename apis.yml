@@ -33,7 +33,7 @@ accessModel:
   - scopes
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/authelia.png
 tags:
@@ -403,6 +403,12 @@ common:
   url: https://www.authelia.com/policies/security/
 - type: Versioning
   url: https://www.authelia.com/policies/versioning/
+- type: UsageTerms
+  url: terms/authelia-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/authelia-privacy-policy.yml
+- type: DataLicense
+  url: data-license/authelia-data-license.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com

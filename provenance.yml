@@ -11,6 +11,12 @@ artifacts:
   capabilities/authelia-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/authelia-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -41,6 +47,9 @@ artifacts:
   conventions/authelia-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/authelia-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/authelia-data-model.yml:
     method: derived
     evidence: declared in the artifact
@@ -56,9 +65,15 @@ artifacts:
   heartbeat/2026-11-02.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/authelia-integration-edges.yml:
-    method: searched
-    evidence: declared in the artifact
+    method: unknown
+    evidence: no authorship recorded
   json-schema/authelia-configuration.schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -77,7 +92,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -141,6 +156,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/authelia-lifecycle.yml:
@@ -208,6 +226,9 @@ artifacts:
   plans/authelia-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/authelia-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/authelia-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -234,6 +255,9 @@ artifacts:
     evidence: declared in the artifact
   skills/authelia-verify-deployment-state.md:
     method: generated
+    evidence: declared in the artifact
+  terms/authelia-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/authelia-well-known.yml:
     method: unknown
