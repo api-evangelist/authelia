@@ -71,6 +71,9 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/authelia-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
@@ -92,7 +95,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -161,6 +164,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/authelia-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -215,6 +221,39 @@ artifacts:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   overlays/authelia-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-authentication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-first-factor-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-oauth-2-0-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-openid-connect-1-0-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-password-change-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-password-reset-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-second-factor-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-state-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-user-elevation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-user-information-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/authelia-utilities-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   packages/authelia-packages.yml:
